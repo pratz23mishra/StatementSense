@@ -1,0 +1,7 @@
+{
+  "name": "StatementSense OCR",
+  "description": "An intelligent bank statement OCR tool that extracts transactions from images or PDFs, categorizes spending, and provides visual insights using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
